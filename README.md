@@ -1,7 +1,7 @@
 # FitStyle
 
-Webshop-Projekt für Sportkleidung für Männer und Frauen im Rahmen der Lehrveranstaltung **DWP (WS 2023/24)** (Repository: `dwp_ws2324_ln`)[cite: 1, 21].  
-Das Repository umfasst zwei Entwicklungsstufen des Shops: eine statische/klassische Version (`FitStyle-html`) sowie die dynamische Weiterentwicklung auf Basis einer eigenen PHP-MVC-Architektur (`FitStyle-php`)[cite: 28, 34, 35].
+Webshop-Projekt für Sportkleidung für Männer und Frauen im Rahmen der Lehrveranstaltung **Dynmaische Web Programmierung (WiSe 2023/24)** (Repository: `dwp_ws2324_ln`).  
+Das Repository umfasst zwei Entwicklungsstufen des Shops: eine statische/klassische Version (`FitStyle-html`) sowie die dynamische Weiterentwicklung auf Basis einer eigenen PHP-MVC-Architektur (`FitStyle-php`).
 
 ## Projektübersicht & Anforderungen
 
